@@ -1,0 +1,19 @@
+.App {
+  background-color: rgb(186, 247, 183);
+  min-height: 100vh;
+}
+h1 {
+  color:rgb(31, 12, 139);
+  font-size:70px;
+  position:absolute;
+  left:480px;
+  top:100px;
+
+}
+.Time {
+  color:rgb(75, 45, 160);
+  font-size:100px;
+  position:absolute;
+  left:500px;
+  top:200px;
+}
