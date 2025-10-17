@@ -1,15 +1,34 @@
 ## About this application:
 
-"Your current time" this is a simple application that will show you the current time  of your location.
+"Your current time" this is a small React app that shows your current local time in real-time using the browser's Date API.
 
-## This application was created with:
+Displays current time based on user's timezone
 
-React and JavaScript
+Updates automatically every second
 
-## For start application:
+Minimalistic responsive UI
 
-Runs the app in the development mode. Open http://localhost:3000 to view it in your browser.
+## Tech stack:
 
-You should use comand in the terminal:
+React 19.0, Vite, CSS.
+
+## Run the application:
+Install dependencies:
+
+npm install
+
+Start the development server:
 
 npm run dev
+
+Then open http://localhost:3000 to view it in your browser.
+
+## Build for production:
+To create an optimized production build, run:
+
+npm run build
+
+The build will be generated in the 'dist' (or 'build') folder ready for deployment.
+
+
+
