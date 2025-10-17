@@ -2,15 +2,19 @@
 
 This is a small React app that shows your current local time in real-time using the browser's Date API.
 
-Displays current time based on user's timezone
+## Functionalities:
 
-Updates automatically every second
+- Displays current time based on user's timezone
 
-Minimalistic responsive UI
+- Updates automatically every second
+
+- Minimalistic responsive UI
 
 ## Tech stack:
 
-React 19.0, Vite, CSS.
+- React 19.0
+- Vite
+- CSS.
 
 ## Run the application:
 Install dependencies:
