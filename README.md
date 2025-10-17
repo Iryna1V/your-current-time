@@ -1,6 +1,6 @@
-## About this Project:
+## About this application:
 
-This is a simple application that will show you the current time  of your location.
+"Your current time" this is a simple application that will show you the current time  of your location.
 
 ## This application was created with:
 
