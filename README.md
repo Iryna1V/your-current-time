@@ -1,6 +1,6 @@
-## About this application:
+## About "Your current time" application:
 
-"Your current time" this is a small React app that shows your current local time in real-time using the browser's Date API.
+This is a small React app that shows your current local time in real-time using the browser's Date API.
 
 Displays current time based on user's timezone
 
